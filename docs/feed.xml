@@ -8199,7 +8199,7 @@
       <CATALOG_NUMBER>22915</CATALOG_NUMBER>
       <PRODUCTCODE>51546555220226</PRODUCTCODE>
       <CURRENCY>ILS</CURRENCY>
-      <PRICE>349.00</PRICE>
+      <PRICE>399.00</PRICE>
       <SHIPMENT_COST>0</SHIPMENT_COST>
       <DELIVERY_TIME>5</DELIVERY_TIME>
       <MANUFACTURER>מודינו</MANUFACTURER>
@@ -8217,7 +8217,7 @@
       <CATALOG_NUMBER>22809</CATALOG_NUMBER>
       <PRODUCTCODE>51546555810050</PRODUCTCODE>
       <CURRENCY>ILS</CURRENCY>
-      <PRICE>349.00</PRICE>
+      <PRICE>379.00</PRICE>
       <SHIPMENT_COST>0</SHIPMENT_COST>
       <DELIVERY_TIME>5</DELIVERY_TIME>
       <MANUFACTURER>מודינו</MANUFACTURER>
@@ -8235,7 +8235,7 @@
       <CATALOG_NUMBER>22816</CATALOG_NUMBER>
       <PRODUCTCODE>51546556301570</PRODUCTCODE>
       <CURRENCY>ILS</CURRENCY>
-      <PRICE>349.00</PRICE>
+      <PRICE>379.00</PRICE>
       <SHIPMENT_COST>0</SHIPMENT_COST>
       <DELIVERY_TIME>5</DELIVERY_TIME>
       <MANUFACTURER>מודינו</MANUFACTURER>
@@ -8253,7 +8253,7 @@
       <CATALOG_NUMBER>74512</CATALOG_NUMBER>
       <PRODUCTCODE>51546556334338</PRODUCTCODE>
       <CURRENCY>ILS</CURRENCY>
-      <PRICE>349.00</PRICE>
+      <PRICE>389.00</PRICE>
       <SHIPMENT_COST>0</SHIPMENT_COST>
       <DELIVERY_TIME>5</DELIVERY_TIME>
       <MANUFACTURER>מודינו</MANUFACTURER>
@@ -8271,7 +8271,7 @@
       <CATALOG_NUMBER>74529</CATALOG_NUMBER>
       <PRODUCTCODE>51546557153538</PRODUCTCODE>
       <CURRENCY>ILS</CURRENCY>
-      <PRICE>349.00</PRICE>
+      <PRICE>379.00</PRICE>
       <SHIPMENT_COST>0</SHIPMENT_COST>
       <DELIVERY_TIME>5</DELIVERY_TIME>
       <MANUFACTURER>מודינו</MANUFACTURER>
@@ -8289,7 +8289,7 @@
       <CATALOG_NUMBER>23004</CATALOG_NUMBER>
       <PRODUCTCODE>51546558365954</PRODUCTCODE>
       <CURRENCY>ILS</CURRENCY>
-      <PRICE>499.00</PRICE>
+      <PRICE>599.00</PRICE>
       <SHIPMENT_COST>0</SHIPMENT_COST>
       <DELIVERY_TIME>5</DELIVERY_TIME>
       <MANUFACTURER>מודינו</MANUFACTURER>
@@ -8307,12 +8307,228 @@
       <CATALOG_NUMBER>22810</CATALOG_NUMBER>
       <PRODUCTCODE>51546559480066</PRODUCTCODE>
       <CURRENCY>ILS</CURRENCY>
-      <PRICE>549.00</PRICE>
+      <PRICE>619.00</PRICE>
       <SHIPMENT_COST>0</SHIPMENT_COST>
       <DELIVERY_TIME>5</DELIVERY_TIME>
       <MANUFACTURER>מודינו</MANUFACTURER>
       <WARRANTY></WARRANTY>
       <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/viper-kamikaze-tier.jpg?v=1797165894</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/viper-bike-scooter-helmet?attribute_pa_%D7%A6%D7%91%D7%A2=%D7%90%D7%A4%D7%95%D7%A8</PRODUCT_URL>
+      <PRODUCT_NAME>קסדת אופניים וקורקינט Viper – 5 צבעים אפור</PRODUCT_NAME>
+      <MODEL>קסדת אופניים וקורקינט Viper – 5 צבעים</MODEL>
+      <DETAILS>קסדת Viper לאופניים ולקורקינט – הקסדה של אותו מותג כמו קורקינטי הפעלולים Viper שבחנות. גימור מט בשני גוונים, מצחייה קדמית ופתחי אוורור לאורך כל הקסדה, כך שהראש נשאר מאוורר גם ברכיבה ארוכה בשמש.זמינה ב-5 צבעים: אפור, כחול, טורקיז, סגול וורוד. כל אחד יבחר את הצבע שלו, ואפשר להתאים אותה לצבע הקורקינט.למה קסדה?ברכיבה על קורקינט, אופניים או סקייטבורד, ובמיוחד בסקייטפארק ובטריקים, חובשים קסדה בכל רכיבה. קונים קורקינט? זה הזמן להוסיף קסדה לאותה הזמנה.מה מקבלים קסדת רכיבה Viper אחת בצבע שבחרתם מצחייה קד</DETAILS>
+      <CATALOG_NUMBER>22168</CATALOG_NUMBER>
+      <PRODUCTCODE>51550102126850</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>99.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/viper-helmet-gray.jpg?v=1797176346</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/viper-bike-scooter-helmet?attribute_pa_%D7%A6%D7%91%D7%A2=%D7%9B%D7%97%D7%95%D7%9C</PRODUCT_URL>
+      <PRODUCT_NAME>קסדת אופניים וקורקינט Viper – 5 צבעים כחול</PRODUCT_NAME>
+      <MODEL>קסדת אופניים וקורקינט Viper – 5 צבעים</MODEL>
+      <DETAILS>קסדת Viper לאופניים ולקורקינט – הקסדה של אותו מותג כמו קורקינטי הפעלולים Viper שבחנות. גימור מט בשני גוונים, מצחייה קדמית ופתחי אוורור לאורך כל הקסדה, כך שהראש נשאר מאוורר גם ברכיבה ארוכה בשמש.זמינה ב-5 צבעים: אפור, כחול, טורקיז, סגול וורוד. כל אחד יבחר את הצבע שלו, ואפשר להתאים אותה לצבע הקורקינט.למה קסדה?ברכיבה על קורקינט, אופניים או סקייטבורד, ובמיוחד בסקייטפארק ובטריקים, חובשים קסדה בכל רכיבה. קונים קורקינט? זה הזמן להוסיף קסדה לאותה הזמנה.מה מקבלים קסדת רכיבה Viper אחת בצבע שבחרתם מצחייה קד</DETAILS>
+      <CATALOG_NUMBER>22168</CATALOG_NUMBER>
+      <PRODUCTCODE>51550123786498</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>99.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/viper-helmet-blue.jpg?v=1797176346</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/viper-bike-scooter-helmet?attribute_pa_%D7%A6%D7%91%D7%A2=%D7%98%D7%95%D7%A8%D7%A7%D7%99%D7%96</PRODUCT_URL>
+      <PRODUCT_NAME>קסדת אופניים וקורקינט Viper – 5 צבעים טורקיז</PRODUCT_NAME>
+      <MODEL>קסדת אופניים וקורקינט Viper – 5 צבעים</MODEL>
+      <DETAILS>קסדת Viper לאופניים ולקורקינט – הקסדה של אותו מותג כמו קורקינטי הפעלולים Viper שבחנות. גימור מט בשני גוונים, מצחייה קדמית ופתחי אוורור לאורך כל הקסדה, כך שהראש נשאר מאוורר גם ברכיבה ארוכה בשמש.זמינה ב-5 צבעים: אפור, כחול, טורקיז, סגול וורוד. כל אחד יבחר את הצבע שלו, ואפשר להתאים אותה לצבע הקורקינט.למה קסדה?ברכיבה על קורקינט, אופניים או סקייטבורד, ובמיוחד בסקייטפארק ובטריקים, חובשים קסדה בכל רכיבה. קונים קורקינט? זה הזמן להוסיף קסדה לאותה הזמנה.מה מקבלים קסדת רכיבה Viper אחת בצבע שבחרתם מצחייה קד</DETAILS>
+      <CATALOG_NUMBER>22168</CATALOG_NUMBER>
+      <PRODUCTCODE>51550123819266</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>99.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/viper-helmet-teal.jpg?v=1797176346</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/viper-bike-scooter-helmet?attribute_pa_%D7%A6%D7%91%D7%A2=%D7%A1%D7%92%D7%95%D7%9C</PRODUCT_URL>
+      <PRODUCT_NAME>קסדת אופניים וקורקינט Viper – 5 צבעים סגול</PRODUCT_NAME>
+      <MODEL>קסדת אופניים וקורקינט Viper – 5 צבעים</MODEL>
+      <DETAILS>קסדת Viper לאופניים ולקורקינט – הקסדה של אותו מותג כמו קורקינטי הפעלולים Viper שבחנות. גימור מט בשני גוונים, מצחייה קדמית ופתחי אוורור לאורך כל הקסדה, כך שהראש נשאר מאוורר גם ברכיבה ארוכה בשמש.זמינה ב-5 צבעים: אפור, כחול, טורקיז, סגול וורוד. כל אחד יבחר את הצבע שלו, ואפשר להתאים אותה לצבע הקורקינט.למה קסדה?ברכיבה על קורקינט, אופניים או סקייטבורד, ובמיוחד בסקייטפארק ובטריקים, חובשים קסדה בכל רכיבה. קונים קורקינט? זה הזמן להוסיף קסדה לאותה הזמנה.מה מקבלים קסדת רכיבה Viper אחת בצבע שבחרתם מצחייה קד</DETAILS>
+      <CATALOG_NUMBER>22168</CATALOG_NUMBER>
+      <PRODUCTCODE>51550123852034</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>99.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/viper-helmet-purple.jpg?v=1797176346</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/viper-bike-scooter-helmet?attribute_pa_%D7%A6%D7%91%D7%A2=%D7%95%D7%A8%D7%95%D7%93</PRODUCT_URL>
+      <PRODUCT_NAME>קסדת אופניים וקורקינט Viper – 5 צבעים ורוד</PRODUCT_NAME>
+      <MODEL>קסדת אופניים וקורקינט Viper – 5 צבעים</MODEL>
+      <DETAILS>קסדת Viper לאופניים ולקורקינט – הקסדה של אותו מותג כמו קורקינטי הפעלולים Viper שבחנות. גימור מט בשני גוונים, מצחייה קדמית ופתחי אוורור לאורך כל הקסדה, כך שהראש נשאר מאוורר גם ברכיבה ארוכה בשמש.זמינה ב-5 צבעים: אפור, כחול, טורקיז, סגול וורוד. כל אחד יבחר את הצבע שלו, ואפשר להתאים אותה לצבע הקורקינט.למה קסדה?ברכיבה על קורקינט, אופניים או סקייטבורד, ובמיוחד בסקייטפארק ובטריקים, חובשים קסדה בכל רכיבה. קונים קורקינט? זה הזמן להוסיף קסדה לאותה הזמנה.מה מקבלים קסדת רכיבה Viper אחת בצבע שבחרתם מצחייה קד</DETAILS>
+      <CATALOG_NUMBER>22168</CATALOG_NUMBER>
+      <PRODUCTCODE>51550123884802</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>99.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/viper-helmet-pink.jpg?v=1797176346</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/viper-kids-helmet?attribute_pa_%D7%A6%D7%91%D7%A2=%D7%9B%D7%97%D7%95%D7%9C</PRODUCT_URL>
+      <PRODUCT_NAME>קסדת ילדים Viper לאופניים ולקורקינט – 3 צבעים כחול</PRODUCT_NAME>
+      <MODEL>קסדת ילדים Viper לאופניים ולקורקינט – 3 צבעים</MODEL>
+      <DETAILS>קסדת ילדים Viper לאופניים, לקורקינט ולסקייטבורד, מאותו מותג כמו קורקינטי ה-Viper שבחנות. קסדה מתכווננת בגימור מבריק, עם פתחי אוורור ולוגו Viper גדול בצד.לפי הספק, הקסדה מתאימה לילדים בגילאי 3–8.זמינה ב-3 צבעים: כחול, שחור וורוד.למה קסדה?כשהילדים רוכבים על קורקינט, אופניים או סקייטבורד, חובשים קסדה בכל רכיבה. קונים קורקינט? זה הזמן להוסיף קסדה לאותה הזמנה.מה מקבלים קסדת ילדים Viper אחת בצבע שבחרתם קסדה מתכווננת פתחי אוורור גימור מבריק שאלות נפוצותלאיזה גיל?לפי הספק, לילדים בגילאי 3–8.תוך כמה זמן </DETAILS>
+      <CATALOG_NUMBER>viper-kids-helmet-51550521131266</CATALOG_NUMBER>
+      <PRODUCTCODE>51550521131266</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>79.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/viper-kids-helmet-blue.jpg?v=1797176978</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/viper-kids-helmet?attribute_pa_%D7%A6%D7%91%D7%A2=%D7%A9%D7%97%D7%95%D7%A8</PRODUCT_URL>
+      <PRODUCT_NAME>קסדת ילדים Viper לאופניים ולקורקינט – 3 צבעים שחור</PRODUCT_NAME>
+      <MODEL>קסדת ילדים Viper לאופניים ולקורקינט – 3 צבעים</MODEL>
+      <DETAILS>קסדת ילדים Viper לאופניים, לקורקינט ולסקייטבורד, מאותו מותג כמו קורקינטי ה-Viper שבחנות. קסדה מתכווננת בגימור מבריק, עם פתחי אוורור ולוגו Viper גדול בצד.לפי הספק, הקסדה מתאימה לילדים בגילאי 3–8.זמינה ב-3 צבעים: כחול, שחור וורוד.למה קסדה?כשהילדים רוכבים על קורקינט, אופניים או סקייטבורד, חובשים קסדה בכל רכיבה. קונים קורקינט? זה הזמן להוסיף קסדה לאותה הזמנה.מה מקבלים קסדת ילדים Viper אחת בצבע שבחרתם קסדה מתכווננת פתחי אוורור גימור מבריק שאלות נפוצותלאיזה גיל?לפי הספק, לילדים בגילאי 3–8.תוך כמה זמן </DETAILS>
+      <CATALOG_NUMBER>viper-kids-helmet-51550522179842</CATALOG_NUMBER>
+      <PRODUCTCODE>51550522179842</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>79.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/viper-kids-helmet-black.jpg?v=1797176978</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/viper-kids-helmet?attribute_pa_%D7%A6%D7%91%D7%A2=%D7%95%D7%A8%D7%95%D7%93</PRODUCT_URL>
+      <PRODUCT_NAME>קסדת ילדים Viper לאופניים ולקורקינט – 3 צבעים ורוד</PRODUCT_NAME>
+      <MODEL>קסדת ילדים Viper לאופניים ולקורקינט – 3 צבעים</MODEL>
+      <DETAILS>קסדת ילדים Viper לאופניים, לקורקינט ולסקייטבורד, מאותו מותג כמו קורקינטי ה-Viper שבחנות. קסדה מתכווננת בגימור מבריק, עם פתחי אוורור ולוגו Viper גדול בצד.לפי הספק, הקסדה מתאימה לילדים בגילאי 3–8.זמינה ב-3 צבעים: כחול, שחור וורוד.למה קסדה?כשהילדים רוכבים על קורקינט, אופניים או סקייטבורד, חובשים קסדה בכל רכיבה. קונים קורקינט? זה הזמן להוסיף קסדה לאותה הזמנה.מה מקבלים קסדת ילדים Viper אחת בצבע שבחרתם קסדה מתכווננת פתחי אוורור גימור מבריק שאלות נפוצותלאיזה גיל?לפי הספק, לילדים בגילאי 3–8.תוך כמה זמן </DETAILS>
+      <CATALOG_NUMBER>viper-kids-helmet-51550522212610</CATALOG_NUMBER>
+      <PRODUCTCODE>51550522212610</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>79.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/viper-kids-helmet-pink.jpg?v=1797176978</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/kids-3d-unicorn-helmet?attribute_pa_%D7%A6%D7%91%D7%A2=%D7%AA%D7%9B%D7%9C%D7%AA</PRODUCT_URL>
+      <PRODUCT_NAME>קסדת חד קרן 3D לילדים – לאופניים ולקורקינט תכלת</PRODUCT_NAME>
+      <MODEL>קסדת חד קרן 3D לילדים – לאופניים ולקורקינט</MODEL>
+      <DETAILS>קסדת חד קרן 3D לילדים – קסדה שילדים באמת רוצים לחבוש. קרן בולטת, עיניים גדולות עם ריסים ועיצוב תלת-ממדי שהופך כל רכיבה לחוויה. כשהקסדה יפה, אין ויכוחים על לחבוש אותה.זמינה ב-2 צבעים: תכלת עם רעמת קשת בענן, וסגול-טורקיז עם קרן ורודה.מתאימה ל אופניים קורקינט סקייטבורד ורולרבליידס מה מקבלים קסדת חד קרן 3D אחת בצבע שבחרתם עיצוב תלת-ממדי עם קרן ורעמה פתחי אוורור שאלות נפוצותתוך כמה זמן מגיע?הקסדה נשלחת עד הבית ומגיעה תוך עד 7 ימי עסקים.מחפשים משהו לבנים? נסו את קסדת הדינוזאור 3D.</DETAILS>
+      <CATALOG_NUMBER>22717</CATALOG_NUMBER>
+      <PRODUCTCODE>51550919753986</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>119.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/kids-3d-helmet-unicorn-blue.jpg?v=1797177677</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/kids-3d-unicorn-helmet?attribute_pa_%D7%A6%D7%91%D7%A2=%D7%A1%D7%92%D7%95%D7%9C-%D7%98%D7%95%D7%A8%D7%A7%D7%99%D7%96</PRODUCT_URL>
+      <PRODUCT_NAME>קסדת חד קרן 3D לילדים – לאופניים ולקורקינט סגול-טורקיז</PRODUCT_NAME>
+      <MODEL>קסדת חד קרן 3D לילדים – לאופניים ולקורקינט</MODEL>
+      <DETAILS>קסדת חד קרן 3D לילדים – קסדה שילדים באמת רוצים לחבוש. קרן בולטת, עיניים גדולות עם ריסים ועיצוב תלת-ממדי שהופך כל רכיבה לחוויה. כשהקסדה יפה, אין ויכוחים על לחבוש אותה.זמינה ב-2 צבעים: תכלת עם רעמת קשת בענן, וסגול-טורקיז עם קרן ורודה.מתאימה ל אופניים קורקינט סקייטבורד ורולרבליידס מה מקבלים קסדת חד קרן 3D אחת בצבע שבחרתם עיצוב תלת-ממדי עם קרן ורעמה פתחי אוורור שאלות נפוצותתוך כמה זמן מגיע?הקסדה נשלחת עד הבית ומגיעה תוך עד 7 ימי עסקים.מחפשים משהו לבנים? נסו את קסדת הדינוזאור 3D.</DETAILS>
+      <CATALOG_NUMBER>22717</CATALOG_NUMBER>
+      <PRODUCTCODE>51550949671170</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>119.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/kids-3d-helmet-unicorn-purple.jpg?v=1797177677</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/kids-3d-dinosaur-helmet?attribute_pa_%D7%A6%D7%91%D7%A2=%D7%9B%D7%97%D7%95%D7%9C</PRODUCT_URL>
+      <PRODUCT_NAME>קסדת דינוזאור 3D לילדים – לאופניים ולקורקינט כחול</PRODUCT_NAME>
+      <MODEL>קסדת דינוזאור 3D לילדים – לאופניים ולקורקינט</MODEL>
+      <DETAILS>קסדת דינוזאור 3D לילדים – קסדה שילדים באמת רוצים לחבוש. קוצים לאורך הראש, עין דרקון גדולה ולהבות בחזית, בעיצוב תלת-ממדי שהופך כל רכיבה להרפתקה. כשהקסדה מגניבה, אין ויכוחים על לחבוש אותה.זמינה ב-2 צבעים: כחול עם להבות צהובות, וכחול-צהוב עם להבות אדומות.מתאימה ל אופניים קורקינט סקייטבורד ורולרבליידס מה מקבלים קסדת דינוזאור 3D אחת בצבע שבחרתם עיצוב תלת-ממדי עם קוצים פתחי אוורור שאלות נפוצותתוך כמה זמן מגיע?הקסדה נשלחת עד הבית ומגיעה תוך עד 7 ימי עסקים.מחפשים משהו לבנות? נסו את קסדת החד קרן 3D.</DETAILS>
+      <CATALOG_NUMBER>22724</CATALOG_NUMBER>
+      <PRODUCTCODE>51550922014978</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>119.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/kids-3d-helmet-dino-blue.jpg?v=1797177678</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/kids-3d-dinosaur-helmet?attribute_pa_%D7%A6%D7%91%D7%A2=%D7%9B%D7%97%D7%95%D7%9C-%D7%A6%D7%94%D7%95%D7%91</PRODUCT_URL>
+      <PRODUCT_NAME>קסדת דינוזאור 3D לילדים – לאופניים ולקורקינט כחול-צהוב</PRODUCT_NAME>
+      <MODEL>קסדת דינוזאור 3D לילדים – לאופניים ולקורקינט</MODEL>
+      <DETAILS>קסדת דינוזאור 3D לילדים – קסדה שילדים באמת רוצים לחבוש. קוצים לאורך הראש, עין דרקון גדולה ולהבות בחזית, בעיצוב תלת-ממדי שהופך כל רכיבה להרפתקה. כשהקסדה מגניבה, אין ויכוחים על לחבוש אותה.זמינה ב-2 צבעים: כחול עם להבות צהובות, וכחול-צהוב עם להבות אדומות.מתאימה ל אופניים קורקינט סקייטבורד ורולרבליידס מה מקבלים קסדת דינוזאור 3D אחת בצבע שבחרתם עיצוב תלת-ממדי עם קוצים פתחי אוורור שאלות נפוצותתוך כמה זמן מגיע?הקסדה נשלחת עד הבית ומגיעה תוך עד 7 ימי עסקים.מחפשים משהו לבנות? נסו את קסדת החד קרן 3D.</DETAILS>
+      <CATALOG_NUMBER>22724</CATALOG_NUMBER>
+      <PRODUCTCODE>51550951309570</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>119.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/kids-3d-helmet-dino-yellow.jpg?v=1797177678</IMAGE>
       <TAX>18</TAX>
       <CATEGORY_ID>432423207170</CATEGORY_ID>
       <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
