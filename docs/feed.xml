@@ -149,7 +149,7 @@
       <PRODUCT_URL>https://modino.co.il/products/et-omanut-tlat-mimad</PRODUCT_URL>
       <PRODUCT_NAME>עט תלת מימד לילדים - יצירה תלת מימדית עם מודינו</PRODUCT_NAME>
       <MODEL>עט תלת מימד לילדים - יצירה תלת מימדית עם מודינו</MODEL>
-      <DETAILS>עט תלת מימד לילדים מבית מודינו מאפשר לילדים ליצור בקלות ובכיף דמויות, צעצועים וקישוטים תלת מימדיים בצבעים מרהיבים. קל לשימוש, ומעודד יצירתיות, ריכוז ודמיון.מה מקבלים בערכה עט תלת מימד שלושה סלילי מילוי בצבעים שונים, כל סליל באורך 3 מטרים כבל USB לחיבור לחשמל העט פועל בחיבור קבוע לחשמל דרך כבל ה-USB המצורף. מי שרוצה ליצור לאורך זמן ובמגוון צבעים גדול יותר יכול להוסיף ערכת מילוי.איך משתמשים בעט תלת מימד מחברים את העט לחשמל בכבל ה-USB. ממתינים כמה שניות לחימום, ולוחצים על הכפתור התחתון 3 שניות עד ש</DETAILS>
+      <DETAILS>עט תלת מימד לילדים מבית מודינו מאפשר לילדים ליצור בקלות ובכיף דמויות, צעצועים וקישוטים תלת מימדיים בצבעים מרהיבים. קל לשימוש, ומעודד יצירתיות, ריכוז ודמיון.מה מקבלים בערכה עט תלת מימד שלושה סלילי מילוי בצבעים שונים, כל סליל באורך 6 מטרים כבל USB לחיבור לחשמל העט פועל בחיבור קבוע לחשמל דרך כבל ה-USB המצורף. מי שרוצה ליצור לאורך זמן ובמגוון צבעים גדול יותר יכול להוסיף ערכת מילוי.איך משתמשים בעט תלת מימד מחברים את העט לחשמל בכבל ה-USB. ממתינים כמה שניות לחימום, ולוחצים על הכפתור התחתון 3 שניות עד ש</DETAILS>
       <CATALOG_NUMBER>727156092870</CATALOG_NUMBER>
       <PRODUCTCODE>45594294550786</PRODUCTCODE>
       <CURRENCY>ILS</CURRENCY>
@@ -8529,6 +8529,366 @@
       <MANUFACTURER>מודינו</MANUFACTURER>
       <WARRANTY></WARRANTY>
       <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/kids-3d-helmet-dino-yellow.jpg?v=1797177678</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/batman-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים לילדים באטמן – מגיל 3, מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים לילדים באטמן – מגיל 3, מוט מתכוונן</MODEL>
+      <DETAILS>🦇 קורקינט 3 גלגלים לילדים באטמן – הרכיבה הראשונה של גיבור העל הקטן מחפשים קורקינט לילדים לגיל הגן? קורקינט באטמן בנוי על 3 גלגלים: שני גלגלים מקדימה וגלגל אחד מאחור. הבסיס הרחב עוזר לילדים בני 3 ומעלה לעמוד יציב, לדחוף עם הרגל וללמוד לשמור על שיווי משקל בלי להתאמץ. העיצוב בשחור וכחול, עם הכיתוב BATMAN לאורך המוט, סמל העטלף ואיור של באטמן על משטח הדריכה – בדיוק מה שילד שאוהב גיבורי על רוצה לקחת לגינה. המוט מתכוונן לגובה, כך שהקורקינט מתאים לילד גם כשהוא גדל. זה קורקינט 3 גלגלים במבנה קבוע ולא מתק</DETAILS>
+      <CATALOG_NUMBER>batman-3-wheel-kids-scooter-51567326724354</CATALOG_NUMBER>
+      <PRODUCTCODE>51567326724354</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>149.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/batman-3-wheel-scooter-1.jpg?v=1797250018</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/superman-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים לילדים סופרמן – מגיל 3, מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים לילדים סופרמן – מגיל 3, מוט מתכוונן</MODEL>
+      <DETAILS>🦸 קורקינט 3 גלגלים לילדים סופרמן – לטוס לגינה כמו גיבור על מחפשים קורקינט לילדים לגיל הגן? קורקינט סופרמן בנוי על 3 גלגלים: שני גלגלים מקדימה וגלגל אחד מאחור. הבסיס הרחב עוזר לילדים בני 3 ומעלה לעמוד יציב, לדחוף עם הרגל וללמוד לשמור על שיווי משקל בלי להתאמץ. העיצוב בכחול ואדום, עם הכיתוב SUPERMAN לאורך המוט, סמל ה-S על הבסיס הקדמי ואיור של סופרמן על משטח הדריכה – בדיוק מה שילד שאוהב גיבורי על רוצה לקחת לגינה. המוט מתכוונן לגובה, כך שהקורקינט מתאים לילד גם כשהוא גדל. זה קורקינט 3 גלגלים במבנה קבו</DETAILS>
+      <CATALOG_NUMBER>superman-3-wheel-kids-scooter-51567393145090</CATALOG_NUMBER>
+      <PRODUCTCODE>51567393145090</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>149.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/superman-1.jpg?v=1797250588</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/barbie-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים לילדים ברבי – מגיל 3, מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים לילדים ברבי – מגיל 3, מוט מתכוונן</MODEL>
+      <DETAILS>💖 קורקינט 3 גלגלים לילדים ברבי – הרכיבה הראשונה בסטייל מחפשים קורקינט לילדים לגיל הגן? קורקינט ברבי בנוי על 3 גלגלים: שני גלגלים מקדימה וגלגל אחד מאחור. הבסיס הרחב עוזר לילדות וילדים בני 3 ומעלה לעמוד יציב, לדחוף עם הרגל וללמוד לשמור על שיווי משקל בלי להתאמץ. העיצוב בוורוד וטורקיז, עם לבבות, כוכבים ולוגו ברבי לאורך המוט ואיור של ברבי וחברתה כפיות על משטח הדריכה. המוט מתכוונן לגובה, כך שהקורקינט מתאים גם כשהילדה גדלה. זה קורקינט 3 גלגלים במבנה קבוע ולא מתקפל, ולכן יש לו פחות חלקים זזים. המוצר ממו</DETAILS>
+      <CATALOG_NUMBER>barbie-3-wheel-kids-scooter-51567393177858</CATALOG_NUMBER>
+      <PRODUCTCODE>51567393177858</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>149.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/barbie-1.jpg?v=1797250588</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/lol-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים לילדים LOL – מגיל 3, מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים לילדים LOL – מגיל 3, מוט מתכוונן</MODEL>
+      <DETAILS>🎀 קורקינט 3 גלגלים לילדים LOL – הבובות האהובות יוצאות לרכוב מחפשים קורקינט לילדים לגיל הגן? קורקינט LOL בנוי על 3 גלגלים: שני גלגלים מקדימה וגלגל אחד מאחור. הבסיס הרחב עוזר לילדות וילדים בני 3 ומעלה לעמוד יציב, לדחוף עם הרגל וללמוד לשמור על שיווי משקל בלי להתאמץ. העיצוב בוורוד עם ידיות כחולות, ואיורים של בובות L.O.L. Surprise! לאורך המוט ועל משטח הדריכה. המוט מתכוונן לגובה, כך שהקורקינט מתאים גם כשהילדה גדלה. זה קורקינט 3 גלגלים במבנה קבוע ולא מתקפל, ולכן יש לו פחות חלקים זזים. המוצר ממותג ברישי</DETAILS>
+      <CATALOG_NUMBER>lol-3-wheel-kids-scooter-51567393210626</CATALOG_NUMBER>
+      <PRODUCTCODE>51567393210626</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>149.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/lol-1.jpg?v=1797250589</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/hello-kitty-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים לילדים הלו קיטי – מגיל 3, מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים לילדים הלו קיטי – מגיל 3, מוט מתכוונן</MODEL>
+      <DETAILS>🎀 קורקינט 3 גלגלים לילדים הלו קיטי – רכיבה ראשונה מתוקה במיוחד מחפשים קורקינט לילדים לגיל הגן? קורקינט הלו קיטי בנוי על 3 גלגלים: שני גלגלים מקדימה וגלגל אחד מאחור. הבסיס הרחב עוזר לילדות וילדים בני 3 ומעלה לעמוד יציב, לדחוף עם הרגל וללמוד לשמור על שיווי משקל בלי להתאמץ. העיצוב בלבן עם גלגלים ורודים וטורקיז, לבבות לאורך המוט ואיורים של הלו קיטי על משטח הדריכה. המוט מתכוונן לגובה, כך שהקורקינט מתאים גם כשהילדה גדלה. זה קורקינט 3 גלגלים במבנה קבוע ולא מתקפל, ולכן יש לו פחות חלקים זזים. המוצר ממותג</DETAILS>
+      <CATALOG_NUMBER>hello-kitty-3-wheel-kids-scooter-51567396782338</CATALOG_NUMBER>
+      <PRODUCTCODE>51567396782338</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>149.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/hellokitty-1.jpg?v=1797250644</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/fireman-sam-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים לילדים סמי הכבאי – מגיל 3, מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים לילדים סמי הכבאי – מגיל 3, מוט מתכוונן</MODEL>
+      <DETAILS>🚒 קורקינט 3 גלגלים לילדים סמי הכבאי – יוצאים למשימה בגינה מחפשים קורקינט לילדים לגיל הגן? קורקינט סמי הכבאי בנוי על 3 גלגלים: שני גלגלים מקדימה וגלגל אחד מאחור. הבסיס הרחב עוזר לילדים בני 3 ומעלה לעמוד יציב, לדחוף עם הרגל וללמוד לשמור על שיווי משקל בלי להתאמץ. העיצוב בכחול עם גלגלים וידיות אדומים, ואיורים של סמי הכבאי לאורך המוט ועל משטח הדריכה. המוט מתכוונן לגובה, כך שהקורקינט מתאים לילד גם כשהוא גדל. זה קורקינט 3 גלגלים במבנה קבוע ולא מתקפל, ולכן יש לו פחות חלקים זזים. המוצר ממותג ברישיון רשמי</DETAILS>
+      <CATALOG_NUMBER>fireman-sam-3-wheel-kids-scooter-51567396847874</CATALOG_NUMBER>
+      <PRODUCTCODE>51567396847874</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>149.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/sami-1.jpg?v=1797250644</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/unicorn-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים לילדים חד קרן – מגיל 3, מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים לילדים חד קרן – מגיל 3, מוט מתכוונן</MODEL>
+      <DETAILS>🦄 קורקינט 3 גלגלים לילדים חד קרן – קסם ורוד על גלגלים מחפשים קורקינט לילדים לגיל הגן? קורקינט חד הקרן בנוי על 3 גלגלים: שני גלגלים מקדימה וגלגל אחד מאחור. הבסיס הרחב עוזר לילדות וילדים בני 3 ומעלה לעמוד יציב, לדחוף עם הרגל וללמוד לשמור על שיווי משקל בלי להתאמץ. העיצוב בוורוד בהיר עם גלגלים ורודים, כוכבים ואיור חד קרן לאורך המוט ועל משטח הדריכה. המוט מתכוונן לגובה, כך שהקורקינט מתאים גם כשהילדה גדלה. זה קורקינט 3 גלגלים במבנה קבוע ולא מתקפל, ולכן יש לו פחות חלקים זזים. ליציאה הראשונה כדאי להוסיף </DETAILS>
+      <CATALOG_NUMBER>unicorn-3-wheel-kids-scooter-51567396913410</CATALOG_NUMBER>
+      <PRODUCTCODE>51567396913410</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>149.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/unicorn-1.jpg?v=1797250645</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/batman-foldable-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים מתקפל לילדים באטמן – מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים מתקפל לילדים באטמן – מוט מתכוונן</MODEL>
+      <DETAILS>🦇 קורקינט 3 גלגלים מתקפל לילדים באטמן – מקפלים, מכניסים לבגאז' ויוצאים מחפשים קורקינט לילדים שקל לקחת לכל מקום? קורקינט באטמן בנוי על 3 גלגלים: שניים מקדימה ואחד מאחור, לעמידה יציבה ולדחיפה בטוחה. הוא מתקפל, כך שהוא נכנס בקלות לתא המטען, לארון או לפינה במרפסת. המוט מתכוונן לגובה, והקורקינט גדל יחד עם הילד. העיצוב בכחול כהה, עם איורי באטמן על המוט ועל משטח הדריכה. מומלץ מגיל 6, ברכיבה עם קסדה. המוצר ממותג ברישיון רשמי ומגיע מהיבואן הרשמי בישראל. ליציאה הראשונה כדאי להוסיף קסדה לילדים, ואת כל הדגמ</DETAILS>
+      <CATALOG_NUMBER>batman-foldable-3-wheel-kids-scooter-51567663939842</CATALOG_NUMBER>
+      <PRODUCTCODE>51567663939842</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>179.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/fbatman-1.jpg?v=1797252180</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/barbie-foldable-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים מתקפל לילדים ברבי – מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים מתקפל לילדים ברבי – מוט מתכוונן</MODEL>
+      <DETAILS>💖 קורקינט 3 גלגלים מתקפל לילדים ברבי – מקפלים, מכניסים לבגאז' ויוצאים מחפשים קורקינט לבנות שקל לקחת לכל מקום? קורקינט ברבי בנוי על 3 גלגלים: שניים מקדימה ואחד מאחור, לעמידה יציבה ולדחיפה בטוחה. הוא מתקפל, כך שהוא נכנס בקלות לתא המטען, לארון או לפינה במרפסת. המוט מתכוונן לגובה, והקורקינט גדל יחד עם הילדה. העיצוב בוורוד, עם איורי ברבי על המוט ועל משטח הדריכה. מומלץ מגיל 6, ברכיבה עם קסדה. המוצר ממותג ברישיון רשמי ומגיע מהיבואן הרשמי בישראל. ליציאה הראשונה כדאי להוסיף קסדה לילדים, ואת כל הדגמים תמצ</DETAILS>
+      <CATALOG_NUMBER>barbie-foldable-3-wheel-kids-scooter-51567663972610</CATALOG_NUMBER>
+      <PRODUCTCODE>51567663972610</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>179.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/fbarbie-1.jpg?v=1797252181</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/lol-foldable-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים מתקפל לילדים LOL – מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים מתקפל לילדים LOL – מוט מתכוונן</MODEL>
+      <DETAILS>🎀 קורקינט 3 גלגלים מתקפל לילדים LOL – מקפלים, מכניסים לבגאז' ויוצאים מחפשים קורקינט לבנות שקל לקחת לכל מקום? קורקינט LOL בנוי על 3 גלגלים: שניים מקדימה ואחד מאחור, לעמידה יציבה ולדחיפה בטוחה. הוא מתקפל, כך שהוא נכנס בקלות לתא המטען, לארון או לפינה במרפסת. המוט מתכוונן לגובה, והקורקינט גדל יחד עם הילדה. העיצוב בוורוד, עם איורי בובות LOL Surprise על המוט ועל משטח הדריכה. מומלץ מגיל 6, ברכיבה עם קסדה. המוצר ממותג ברישיון רשמי ומגיע מהיבואן הרשמי בישראל. ליציאה הראשונה כדאי להוסיף קסדה לילדים, ואת כ</DETAILS>
+      <CATALOG_NUMBER>lol-foldable-3-wheel-kids-scooter-51567664005378</CATALOG_NUMBER>
+      <PRODUCTCODE>51567664005378</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>179.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/flol-1.jpg?v=1797252181</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/hello-kitty-foldable-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים מתקפל לילדים הלו קיטי – מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים מתקפל לילדים הלו קיטי – מוט מתכוונן</MODEL>
+      <DETAILS>🎀 קורקינט 3 גלגלים מתקפל לילדים הלו קיטי – מקפלים, מכניסים לבגאז' ויוצאים מחפשים קורקינט לבנות שקל לקחת לכל מקום? קורקינט הלו קיטי בנוי על 3 גלגלים: שניים מקדימה ואחד מאחור, לעמידה יציבה ולדחיפה בטוחה. הוא מתקפל, כך שהוא נכנס בקלות לתא המטען, לארון או לפינה במרפסת. המוט מתכוונן לגובה, והקורקינט גדל יחד עם הילדה. העיצוב בוורוד בהיר, עם איורי הלו קיטי על המוט ועל משטח הדריכה. מומלץ מגיל 6, ברכיבה עם קסדה. המוצר ממותג ברישיון רשמי ומגיע מהיבואן הרשמי בישראל. ליציאה הראשונה כדאי להוסיף קסדה לילדים, </DETAILS>
+      <CATALOG_NUMBER>hello-kitty-foldable-3-wheel-kids-scooter-51567664070914</CATALOG_NUMBER>
+      <PRODUCTCODE>51567664070914</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>179.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/fhellokitty-1.jpg?v=1797252182</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/fireman-sam-foldable-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים מתקפל לילדים סמי הכבאי – מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים מתקפל לילדים סמי הכבאי – מוט מתכוונן</MODEL>
+      <DETAILS>🚒 קורקינט 3 גלגלים מתקפל לילדים סמי הכבאי – מקפלים, מכניסים לבגאז' ויוצאים מחפשים קורקינט לילדים שקל לקחת לכל מקום? קורקינט סמי הכבאי בנוי על 3 גלגלים: שניים מקדימה ואחד מאחור, לעמידה יציבה ולדחיפה בטוחה. הוא מתקפל, כך שהוא נכנס בקלות לתא המטען, לארון או לפינה במרפסת. המוט מתכוונן לגובה, והקורקינט גדל יחד עם הילד. העיצוב בכחול, עם איורי סמי הכבאי על המוט ועל משטח הדריכה. מומלץ מגיל 6, ברכיבה עם קסדה. המוצר ממותג ברישיון רשמי ומגיע מהיבואן הרשמי בישראל. ליציאה הראשונה כדאי להוסיף קסדה לילדים, ואת</DETAILS>
+      <CATALOG_NUMBER>fireman-sam-foldable-3-wheel-kids-scooter-51567664103682</CATALOG_NUMBER>
+      <PRODUCTCODE>51567664103682</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>179.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/fsami-1.jpg?v=1797252182</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/super-wings-foldable-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים מתקפל לילדים מטוסי על – מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים מתקפל לילדים מטוסי על – מוט מתכוונן</MODEL>
+      <DETAILS>✈️ קורקינט 3 גלגלים מתקפל לילדים מטוסי על – מקפלים, מכניסים לבגאז' ויוצאים מחפשים קורקינט לילדים שקל לקחת לכל מקום? קורקינט מטוסי על בנוי על 3 גלגלים: שניים מקדימה ואחד מאחור, לעמידה יציבה ולדחיפה בטוחה. הוא מתקפל, כך שהוא נכנס בקלות לתא המטען, לארון או לפינה במרפסת. המוט מתכוונן לגובה, והקורקינט גדל יחד עם הילד. העיצוב בתכלת, עם איורי מטוסי על (Super Wings) על המוט ועל משטח הדריכה. מומלץ מגיל 6, ברכיבה עם קסדה. המוצר ממותג ברישיון רשמי ומגיע מהיבואן הרשמי בישראל. ליציאה הראשונה כדאי להוסיף קסדה</DETAILS>
+      <CATALOG_NUMBER>super-wings-foldable-3-wheel-kids-scooter-51567664169218</CATALOG_NUMBER>
+      <PRODUCTCODE>51567664169218</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>179.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/fsuperwings-1.jpg?v=1797252183</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/unicorn-foldable-3-wheel-kids-scooter</PRODUCT_URL>
+      <PRODUCT_NAME>קורקינט 3 גלגלים מתקפל לילדים חד קרן – מוט מתכוונן</PRODUCT_NAME>
+      <MODEL>קורקינט 3 גלגלים מתקפל לילדים חד קרן – מוט מתכוונן</MODEL>
+      <DETAILS>🦄 קורקינט 3 גלגלים מתקפל לילדים חד קרן – מקפלים, מכניסים לבגאז' ויוצאים מחפשים קורקינט לבנות שקל לקחת לכל מקום? קורקינט חד קרן בנוי על 3 גלגלים: שניים מקדימה ואחד מאחור, לעמידה יציבה ולדחיפה בטוחה. הוא מתקפל, כך שהוא נכנס בקלות לתא המטען, לארון או לפינה במרפסת. המוט מתכוונן לגובה, והקורקינט גדל יחד עם הילדה. העיצוב בוורוד, עם איורי חד קרן על המוט ועל משטח הדריכה. מומלץ מגיל 6, ברכיבה עם קסדה. ליציאה הראשונה כדאי להוסיף קסדה לילדים, ואת כל הדגמים תמצאו בקורקינט לילדים. ✨ למה תאהבו אותו? ✔ מתקפל –</DETAILS>
+      <CATALOG_NUMBER>unicorn-foldable-3-wheel-kids-scooter-51567664234754</CATALOG_NUMBER>
+      <PRODUCTCODE>51567664234754</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>179.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/funicorn-1.jpg?v=1797252184</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/glitter-dumpling-squishy-basket</PRODUCT_URL>
+      <PRODUCT_NAME>סקווישי דמפלינג נצנצים בסלסלה – כדור לחץ מנצנץ 8.5 ס"מ</PRODUCT_NAME>
+      <MODEL>סקווישי דמפלינג נצנצים בסלסלה – כדור לחץ מנצנץ 8.5 ס"מ</MODEL>
+      <DETAILS>✨ סקווישי דמפלינג נצנצים – הדמפלינג הכי נוצץ בכיתה סקווישי דמפלינג מלא נצנצים, עם פרצוף קטן וחמוד, שמגיע בתוך סלסלת אידוי קטנה בדיוק כמו דמפלינג אמיתי. לוחצים, מועכים, משחררים – והוא חוזר לאט לצורה שלו. כדור לחץ רך כזה הוא בדיוק מה שילדים אוהבים להחזיק ביד בזמן שיעורי בית, בנסיעה או מול המסך. הנצנצים בתוך הדמפלינג זזים בכל לחיצה, כך שגם להסתכל עליו זה כיף. הצבע נבחר באקראי מתוך המארז, ולכן כל פתיחה היא הפתעה קטנה. מתאים מאוד כמתנה קטנה ליום הולדת, כפרס בגן ובכיתה, או כתוספת לחבילת הפתעות. עוד צע</DETAILS>
+      <CATALOG_NUMBER>26739</CATALOG_NUMBER>
+      <PRODUCTCODE>51569112613122</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>20.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/26739.jpg?v=1797256925</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/glow-in-the-dark-dumpling-squishy</PRODUCT_URL>
+      <PRODUCT_NAME>סקווישי דמפלינג זוהר בחושך – דמפלינג לחיצה בסלסלה</PRODUCT_NAME>
+      <MODEL>סקווישי דמפלינג זוהר בחושך – דמפלינג לחיצה בסלסלה</MODEL>
+      <DETAILS>🌙 סקווישי דמפלינג זוהר בחושך – הכיף ממשיך גם כשמכבים את האור סקווישי דמפלינג רך וחמוד עם פרצוף מחייך, שמגיע בתוך סלסלת אידוי קטנה. ביום הוא דמפלינג לחיצה רגיל ונעים, ובלילה הוא מתחיל לזהור. מחזיקים אותו כמה דקות באור, מכבים את המנורה – והוא זוהר בחדר. ילדים אוהבים לבדוק את זה שוב ושוב לפני השינה. כמו כל כדור לחץ טוב, הוא נמעך עד הסוף וחוזר לאט לצורה שלו, ולכן הוא מרגיע ידיים עסוקות בזמן שיעורים, בנסיעה או מול המסך. הצבע נבחר באקראי מתוך המארז, כך שכל פתיחה היא הפתעה. מתנה קטנה ומשמחת ליום הולדת,</DETAILS>
+      <CATALOG_NUMBER>26744</CATALOG_NUMBER>
+      <PRODUCTCODE>51569112678658</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>20.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/8cc003304edd92e189fdd8713d438da0.jpg?v=1797256926</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/minion-squishy-stress-ball</PRODUCT_URL>
+      <PRODUCT_NAME>סקווישי מיניון – כדור לחץ רך עם לולאת תלייה</PRODUCT_NAME>
+      <MODEL>סקווישי מיניון – כדור לחץ רך עם לולאת תלייה</MODEL>
+      <DETAILS>💛 סקווישי מיניון – כדור לחץ צהוב ומצחיק המיניונים הצהובים והמשוגעים בגרסת סקווישי רכה שאפשר ללחוץ, למעוך ולשחרר. הכדור לחץ חוזר לאט לצורה שלו, ולכן הוא נעים להחזקה ביד בזמן שיעורי בית, בהפסקה או בנסיעה ארוכה. יש לו לולאה קטנה, כך שאפשר לתלות אותו על תיק בית הספר, על הקלמר או על צרור המפתחות. הדגם נבחר באקראי מתוך המארז, כך שכל מיניון הוא הפתעה קטנה. זו מתנה זולה ומשמחת ליום הולדת, פרס לכיתה, או תוספת לשקית הפתעות. ילדים שאוהבים את סרטי המיניונים מתלהבים במיוחד. עוד צעצועי לחיצה, דמפלינגים וקוביו</DETAILS>
+      <CATALOG_NUMBER>26738</CATALOG_NUMBER>
+      <PRODUCTCODE>51569112744194</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>20.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/minions-squishy-closeup.jpg?v=1797256927</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/mm-cube-squishy</PRODUCT_URL>
+      <PRODUCT_NAME>סקווישי קובייה M&amp;M – קוביית לחץ רכה בקופסה</PRODUCT_NAME>
+      <MODEL>סקווישי קובייה M&amp;M – קוביית לחץ רכה בקופסה</MODEL>
+      <DETAILS>🍬 סקווישי קובייה M&amp;M – צבעונית, רכה ומוכנה למתנה סקווישי בצורת קובייה רכה בצבעים ובעיצוב של סוכריות ה-M&amp;M המוכרות. לוחצים, מועכים, משחררים – והקובייה חוזרת לאט לצורה שלה. זו קוביית לחץ נעימה שילדים אוהבים להחזיק ביד בזמן שיעורי בית, בנסיעה או סתם כשצריך להירגע רגע. כל קובייה מגיעה בקופסה אישית, ולכן היא מוכנה למתנה בלי לעטוף. הצבע נבחר באקראי מתוך המארז, כך שגם הפתיחה היא חלק מהכיף. מתנה קטנה ושווה ליום הולדת, להצטיינות בכיתה, או כהפתעה לאח או לאחות. מחפשים עוד צעצועי לחיצה? בקולקציית הסקווישי י</DETAILS>
+      <CATALOG_NUMBER>26798</CATALOG_NUMBER>
+      <PRODUCTCODE>51569119297794</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>30.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/00-L1221426_02_large_28b43a30-cfc3-4f4d-a476-dd528cdeeb53.jpg?v=1797256972</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/cola-can-squishy</PRODUCT_URL>
+      <PRODUCT_NAME>סקווישי פחית קולה – פחית לחץ רכה ונמעכת</PRODUCT_NAME>
+      <MODEL>סקווישי פחית קולה – פחית לחץ רכה ונמעכת</MODEL>
+      <DETAILS>🥤 סקווישי פחית קולה – נראית אמיתית, נמעכת כמו כרית פחית קולה אדומה ואייקונית בגרסת סקווישי רכה. היא נראית בדיוק כמו פחית אמיתית, אבל ברגע שלוחצים עליה היא נמעכת עד הסוף – ואז חוזרת לאט לצורה שלה. השילוב בין המראה המוכר לתחושה הרכה מצחיק ילדים ומפתיע מבוגרים, וזה בדיוק מה שהופך אותה למתנה קטנה ומגניבה. כמו כל צעצוע לחץ טוב, הפחית עוזרת לפרוק מתח ולהעסיק ידיים בזמן שיעורי בית, בנסיעה או מול המסך. היא מגיעה בקופסה אישית, כך שהיא מוכנה למתנה ליום הולדת, להפתעה בכיתה או לשקית ממתקים בלי ממתקים. עוד צ</DETAILS>
+      <CATALOG_NUMBER>26793</CATALOG_NUMBER>
+      <PRODUCTCODE>51569119330562</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>20.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/2285159456021.jpg?v=1797256973</IMAGE>
+      <TAX>18</TAX>
+      <CATEGORY_ID>432423207170</CATEGORY_ID>
+      <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
+    </PRODUCT>
+    <PRODUCT>
+      <PRODUCT_URL>https://modino.co.il/products/nice-cube-ice-squishy</PRODUCT_URL>
+      <PRODUCT_NAME>סקווישי קרח – קובייה שקופה מנצנצת בקופסה | Nice Cube</PRODUCT_NAME>
+      <MODEL>סקווישי קרח – קובייה שקופה מנצנצת בקופסה | Nice Cube</MODEL>
+      <DETAILS>🧊 סקווישי קרח – קוביית ג'לי שקופה ומנצנצת סקווישי קרח בצורת קובייה שקופה, מלאה נצנצים, שנראית בדיוק כמו קוביית קרח. על הקובייה יש בליטות קטנות ונעימות למגע, כך שכל לחיצה מרגישה קצת אחרת. מועכים, לוחצים, משחררים – והקובייה חוזרת לצורה שלה. ילדים אוהבים להחזיק אותה מול האור ולראות את הנצנצים זזים. הקובייה מגיעה בקופסה אישית ומוכנה למתנה. הצבע נבחר באקראי, כך שכל פתיחה היא הפתעה קטנה. מתאימה כפרס בכיתה, כמתנה ליום הולדת או כצעצוע לחץ להרגעה בזמן שיעורי בית. בקולקציית הסקווישי וצעצועי הלחיצה יש עוד </DETAILS>
+      <CATALOG_NUMBER>26751</CATALOG_NUMBER>
+      <PRODUCTCODE>51569119428866</PRODUCTCODE>
+      <CURRENCY>ILS</CURRENCY>
+      <PRICE>20.00</PRICE>
+      <SHIPMENT_COST>0</SHIPMENT_COST>
+      <DELIVERY_TIME>5</DELIVERY_TIME>
+      <MANUFACTURER>מודינו</MANUFACTURER>
+      <WARRANTY></WARRANTY>
+      <IMAGE>https://cdn.shopify.com/s/files/1/0675/7947/8274/files/Cat_486091_21034.jpg?v=1797256974</IMAGE>
       <TAX>18</TAX>
       <CATEGORY_ID>432423207170</CATEGORY_ID>
       <CATEGORY_NAME>צעצועים ומשחקים</CATEGORY_NAME>
